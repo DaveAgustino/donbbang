@@ -1,6 +1,5 @@
 import React from 'react';
 import { RefreshCw } from 'lucide-react';
-import type { Match } from '../../data/mockData';
 import { GAMES, MATCH_TYPES, STAKES, SERVERS, MODES, SORT_OPTIONS } from '../../data/mockData';
 
 interface MatchSearchBarProps {

@@ -55,7 +55,7 @@ const GameThumbnail: React.FC<GameThumbnailProps> = ({ game, width = 56, height 
       }} />
       <span style={{
         fontFamily: 'var(--font-display)',
-        fontSize: Math.max(6, width / 8),
+        fontSize: Math.max(6, (typeof width === 'number' ? width : 56) / 8),
         fontWeight: 700,
         color: cfg.accent,
         textAlign: 'center',

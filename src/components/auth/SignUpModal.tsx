@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { X, RefreshCw, Volume2, ChevronRight, CheckCircle, Gift } from 'lucide-react';
 import { useAuthStore } from '../../store/useAuthStore';
-import GameThumbnail from '../ui/GameThumbnail';
 
 const Field: React.FC<{ label: string; required?: boolean; children: React.ReactNode; helper?: React.ReactNode; error?: string }> = ({ label, required, children, helper, error }) => (
   <div style={{ display: 'flex', flexDirection: 'column', marginBottom: 14 }}>

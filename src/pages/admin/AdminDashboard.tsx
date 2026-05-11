@@ -1,9 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { Users, CreditCard, Gamepad2, PlayCircle, Clock, Zap, HeadphonesIcon, TrendingUp, Network, FileText, Bell, Mail, RefreshCw, Search } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Users, CreditCard, Gamepad2, PlayCircle, Clock, Zap, HeadphonesIcon, TrendingUp, Network, FileText, Bell, Mail, RefreshCw } from 'lucide-react';
+
 
 const AdminDashboard: React.FC = () => {
-  const navigate = useNavigate();
   const [currentTime, setCurrentTime] = useState('');
 
   useEffect(() => {

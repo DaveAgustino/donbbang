@@ -1,5 +1,5 @@
 import React from 'react';
-import { ChevronRight, Trophy, Clock, Medal, Users, UserPlus, FileText, HelpCircle } from 'lucide-react';
+import { ChevronRight, HelpCircle } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import { useMatchStore } from '../../store/useMatchStore';
 

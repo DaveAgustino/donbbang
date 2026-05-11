@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, ChevronRight, CheckCircle, Clock } from 'lucide-react';
+import { X } from 'lucide-react';
 import { useMatchStore } from '../../store/useMatchStore';
 
 const Field: React.FC<{ label: string; optional?: boolean; children: React.ReactNode }> = ({ label, optional, children }) => (

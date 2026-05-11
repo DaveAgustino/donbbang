@@ -5,7 +5,7 @@ import MatchInfoTab from './MatchInfoTab';
 import ParticipantInfoTab from './ParticipantInfoTab';
 
 const MatchModal: React.FC = () => {
-  const { modalOpen, selectedMatch, activeTab, joinState, closeModal, setTab, joinMatch } = useMatchStore();
+  const { modalOpen, selectedMatch, activeTab, closeModal, setTab } = useMatchStore();
 
   // Close on Escape
   useEffect(() => {

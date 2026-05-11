@@ -1,6 +1,6 @@
 import React from 'react';
 import MatchTable from '../components/match/MatchTable';
-import { RefreshCw, Search } from 'lucide-react';
+import { RefreshCw } from 'lucide-react';
 
 const MatchListPage: React.FC = () => {
   return (

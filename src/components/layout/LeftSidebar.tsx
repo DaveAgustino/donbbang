@@ -1,11 +1,10 @@
 import React from 'react';
-import { User, Lock, Send, LogOut } from 'lucide-react';
-import { useLocation, Link } from 'react-router-dom';
+import { User, Lock, LogOut } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import LiveChat from '../ui/LiveChat';
 import { useAuthStore } from '../../store/useAuthStore';
 
 const LeftSidebar: React.FC = () => {
-  const location = useLocation();
   const { openSignUp, user, logout } = useAuthStore();
 
   return (
